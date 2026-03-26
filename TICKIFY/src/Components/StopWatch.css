@@ -1,0 +1,213 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header/Sidebar Container */
+.header-sidebar {
+  width: 250px;
+  height: 100vh;
+  background-color: #3a3a3a;
+  color: #fff;
+  padding: 0;
+  border-right: 1px solid #333;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+/* Header Heading */
+.header-sidebar h1 {
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin: 0;
+  padding: 1.5rem 1.5rem;
+  color: #fff;
+  letter-spacing: 0.02em;
+  margin-bottom: 1.5rem;
+  background-color: #404040;
+  text-align: center;
+}
+
+/* Sidebar Menu List */
+.header-sidebar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+}
+
+/* Menu Items */
+.header-sidebar li {
+  padding: 0.875rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #b0b0b0;
+  font-size: 0.95rem;
+  font-weight: 400;
+  border-left: 4px solid transparent;
+}
+
+/* Menu Items Hover */
+.header-sidebar li:hover {
+  background-color: #e8e8e8;
+  border-left-color: #333;
+}
+
+/* Menu Items Active */
+.header-sidebar li.active {
+  background-color: #e8e8e8;
+  border-left-color: #333;
+  font-weight: 600;
+}
+
+/* Icons in Menu */
+.header-sidebar li svg {
+  font-size: 1rem;
+  min-width: 1rem;
+  color: #333;
+}
+
+/* Scrollbar Styling */
+.header-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.header-sidebar::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+.header-sidebar::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+.header-sidebar::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+/* Main App Container */
+.app-container {
+  display: flex;
+  height: 100vh;
+  background-color: #000;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  margin-left: 250px;
+}
+
+/* Main Content Area */
+.main-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #000;
+  overflow: hidden;
+}
+
+/* Content Area */
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+}
+
+/* Time Display */
+.content h2 {
+  font-size: 5.5rem;
+  font-weight: bold;
+  color: #ff9800;
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 30px rgba(255, 152, 0, 0.8);
+  font-style: italic;
+  font-weight: 900;
+}
+
+/* Button Container */
+.button-container {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Buttons */
+.content button {
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.6rem 1.8rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.25rem;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  height: 45px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  display: inline-block;
+  margin: 0 0.25rem;
+}
+
+/* Reset Button */
+.button-container button:nth-child(1) {
+  background-color: #b8860b;
+  color: white;
+}
+
+.button-container button:nth-child(1):hover {
+  background-color: #9a7108;
+  box-shadow: 0 0 20px rgba(184, 134, 11, 0.7);
+  transform: scale(1.05);
+}
+
+.button-container button:nth-child(1):active {
+  transform: scale(0.98);
+}
+
+/* Start Button */
+.button-container button:nth-child(2) {
+  background-color: #4caf50;
+  color: white;
+}
+
+.button-container button:nth-child(2):hover {
+  background-color: #45a049;
+  box-shadow: 0 0 20px rgba(76, 175, 80, 0.7);
+  transform: scale(1.05);
+}
+
+.button-container button:nth-child(2):active {
+  transform: scale(0.98);
+}
+
+/* Stop Button */
+.button-container button:nth-child(3) {
+  background-color: #ff5252;
+  color: white;
+}
+
+.button-container button:nth-child(3):hover {
+  background-color: #ff1744;
+  box-shadow: 0 0 20px rgba(255, 82, 82, 0.7);
+  transform: scale(1.05);
+}
+
+.button-container button:nth-child(3):active {
+  transform: scale(0.98);
+}
